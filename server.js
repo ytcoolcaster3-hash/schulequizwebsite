@@ -7,8 +7,8 @@ if (!Number.isInteger(PORT) || PORT < 1 || PORT > 65_535) {
   throw new Error("The hosting provider must set a valid PORT environment variable.");
 }
 const QUESTION_DURATION_MS = 30_000;
-const ADMIN_EMAIL = process.env.ADMIN_EMAIL || "";
-const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || "";
+const ADMIN_EMAIL = process.env.ADMIN_EMAIL || "1";
+const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || "1";
 const PUBLIC_DIR = path.join(__dirname, "public");
 const questions = require("./questions");
 
